@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Logo Lockups</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;padding:24px;background:var(--bone);font-family:var(--font-body);}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .cell{padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:140px;border:1px solid var(--ink-12);}
+  .cell img{width:64px;height:64px;}
+  .l{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-60);font-weight:600;}
+  .dk{background:var(--ink);color:var(--bone);border-color:transparent;}
+  .ol{background:var(--olive);color:var(--bone);border-color:transparent;}
+</style></head><body>
+<div class="grid">
+  <div class="cell"><img src="../assets/logo.svg"><div class="l">Primary · on bone</div></div>
+  <div class="cell ol"><img src="../assets/logo-bone.svg"><div class="l" style="color:rgba(246,242,234,.7)">On olive</div></div>
+  <div class="cell dk"><img src="../assets/logo-bone.svg"><div class="l" style="color:rgba(246,242,234,.7)">On ink</div></div>
+  <div class="cell"><img src="../assets/logo-ink.svg"><div class="l">Mono · ink</div></div>
+</div>
+</body></html>

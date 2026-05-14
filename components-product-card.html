@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Product Card</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;padding:24px;background:var(--bone);}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .card{background:var(--paper);border:1px solid var(--ink-12);padding:20px;display:flex;flex-direction:column;gap:14px;transition:border-color 180ms var(--ease-soft);}
+  .card:hover{border-color:var(--gold);}
+  .num{font-family:var(--font-display);font-style:italic;font-size:22px;color:var(--gold);}
+  .t{font-family:var(--font-display);font-size:22px;line-height:1.15;color:var(--ink);font-weight:500;}
+  .d{font-family:var(--font-body);font-size:13px;color:var(--ink-60);line-height:1.55;}
+  .arrow{margin-top:auto;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-weight:600;display:inline-flex;gap:8px;align-items:center;}
+</style></head><body>
+<div class="grid">
+  <div class="card">
+    <div class="num">01</div>
+    <div class="t">Seguro de Vida</div>
+    <div class="d">La herencia que llega antes que cualquier otra.</div>
+    <div class="arrow">Conocer →</div>
+  </div>
+  <div class="card">
+    <div class="num">02</div>
+    <div class="t">Gastos Médicos<br/>Mayores</div>
+    <div class="d">Cobertura para los eventos que no avisan.</div>
+    <div class="arrow">Conocer →</div>
+  </div>
+  <div class="card">
+    <div class="num">03</div>
+    <div class="t">Modalidad 40</div>
+    <div class="d">Aumenta tu pensión del IMSS con estrategia.</div>
+    <div class="arrow">Conocer →</div>
+  </div>
+</div>
+</body></html>

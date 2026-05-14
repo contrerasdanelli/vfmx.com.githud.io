@@ -1,0 +1,48 @@
+/* component-specific tweaks layered on top of colors_and_type.css */
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+img { max-width: 100%; display: block; }
+
+button { font-family: var(--font-body); cursor: pointer; }
+
+section { padding: var(--s-7) 0; }
+@media (max-width: 720px) { section { padding: var(--s-6) 0; } }
+
+.section-num {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold);
+  font-size: 18px;
+  letter-spacing: 0.02em;
+}
+
+.kicker-row {
+  display: flex; align-items: center; gap: 14px;
+  margin-bottom: var(--s-3);
+}
+.kicker-row .line { flex: 1; height: 1px; background: var(--ink-12); }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-body); font-weight: 600;
+  font-size: 14px; letter-spacing: 0.04em;
+  padding: 16px 28px; border: 0; cursor: pointer;
+  text-decoration: none; transition: all var(--dur-hover) var(--ease-soft);
+}
+.btn-primary { background: var(--olive); color: var(--bone); }
+.btn-primary:hover { background: var(--olive-deep); }
+.btn-primary:active { transform: scale(0.98); }
+.btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: var(--bone); }
+.btn-link {
+  background: transparent; color: var(--ink); padding: 8px 0;
+  border-bottom: 1.5px solid var(--gold); border-radius: 0;
+}
+.btn-link:hover { color: var(--gold-deep); }
+
+.icon { width: 18px; height: 18px; flex-shrink: 0; }
+.icon-lg { width: 28px; height: 28px; }

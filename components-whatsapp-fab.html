@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>WhatsApp FAB</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;padding:24px;background:var(--bone-soft);min-height:280px;position:relative;font-family:var(--font-body);}
+  .label{font-size:11px;color:var(--ink-60);text-transform:uppercase;letter-spacing:.12em;font-weight:600;}
+  .fab{position:absolute;right:24px;bottom:24px;width:60px;height:60px;border-radius:999px;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 32px -16px rgba(14,15,12,.28);cursor:pointer;transition:transform 180ms var(--ease-soft);}
+  .fab:hover{transform:translateY(-2px);}
+  .fab svg{width:30px;height:30px;}
+  .tooltip{position:absolute;right:96px;bottom:36px;background:var(--ink);color:var(--bone);font-size:12px;letter-spacing:.04em;padding:10px 14px;font-weight:500;}
+  .tooltip::after{content:"";position:absolute;right:-6px;top:50%;transform:translateY(-50%) rotate(45deg);width:10px;height:10px;background:var(--ink);}
+</style></head><body>
+<div class="label">Floating WhatsApp button — bottom-right, always visible</div>
+<div class="tooltip">Confírmame por WhatsApp</div>
+<div class="fab">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M27.18 4.74A15.86 15.86 0 0 0 16.04.06 16 16 0 0 0 2.2 23.9L.1 31.94l8.24-2.16a15.94 15.94 0 0 0 7.64 1.94A16 16 0 0 0 27.18 4.74Z"/></svg>
+</div>
+</body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Buttons</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;padding:24px;background:var(--bone);font-family:var(--font-body);}
+  .wrap{display:flex;flex-direction:column;gap:14px;}
+  .row{display:flex;align-items:center;gap:12px;}
+  .l{font-size:11px;color:var(--ink-60);text-transform:uppercase;letter-spacing:.12em;font-weight:600;min-width:92px;}
+  .btn{font-family:var(--font-body);font-weight:600;font-size:14px;letter-spacing:.02em;padding:14px 24px;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;}
+  .btn.primary{background:var(--olive);color:var(--bone);}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);}
+  .btn.gold{background:transparent;color:var(--ink);border-bottom:1.5px solid var(--gold);padding:8px 0;}
+  .btn.wa{background:#25D366;color:#fff;border-radius:999px;padding:12px 18px;}
+  .btn svg{width:16px;height:16px;}
+</style></head><body>
+<div class="wrap">
+  <div class="row"><div class="l">Primary</div><button class="btn primary">Agenda una conversación</button></div>
+  <div class="row"><div class="l">Secondary</div><button class="btn ghost">Ver servicios</button></div>
+  <div class="row"><div class="l">Text link</div><button class="btn gold">Leer la historia</button></div>
+  <div class="row"><div class="l">WhatsApp</div><button class="btn wa">
+    <svg viewBox="0 0 32 32" fill="#fff"><path d="M27.18 4.74A15.86 15.86 0 0 0 16.04.06 16 16 0 0 0 2.2 23.9L.1 31.94l8.24-2.16a15.94 15.94 0 0 0 7.64 1.94A16 16 0 0 0 27.18 4.74Z"/></svg>
+    Escríbeme</button></div>
+</div>
+</body></html>

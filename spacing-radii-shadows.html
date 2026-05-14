@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Radii & Shadows</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;padding:24px;background:var(--bone);font-family:var(--font-body);}
+  .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .card{background:var(--paper);border:1px solid var(--ink-12);padding:18px;text-align:center;}
+  .swatch{height:56px;background:var(--olive);margin:0 auto 12px;width:80%;}
+  .l{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-60);font-weight:600;}
+  .v{font-size:13px;color:var(--ink);font-weight:600;margin-top:2px;}
+</style></head><body>
+<div class="wrap">
+  <div class="card"><div class="swatch" style="border-radius:0"></div><div class="l">Sharp</div><div class="v">--r-0</div></div>
+  <div class="card"><div class="swatch" style="border-radius:2px"></div><div class="l">Subtle</div><div class="v">--r-xs · 2px</div></div>
+  <div class="card"><div class="swatch" style="border-radius:4px"></div><div class="l">Soft</div><div class="v">--r-sm · 4px</div></div>
+  <div class="card"><div class="swatch" style="border-radius:999px"></div><div class="l">Pill</div><div class="v">--r-pill</div></div>
+
+  <div class="card" style="grid-column:span 2"><div class="swatch" style="box-shadow:0 12px 32px -16px rgba(14,15,12,.28);height:48px;width:48px;border-radius:999px;background:#25D366"></div><div class="l">Elevation</div><div class="v">--shadow-fab</div></div>
+  <div class="card" style="grid-column:span 2"><div class="swatch" style="box-shadow:0 24px 60px -20px rgba(14,15,12,.30);height:60px;background:var(--paper);border:1px solid var(--ink-12)"></div><div class="l">Modal</div><div class="v">--shadow-modal</div></div>
+</div>
+</body></html>

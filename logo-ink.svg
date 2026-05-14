@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <path d="M60 6 L108 22 V58 C108 86 88 108 60 116 C32 108 12 86 12 58 V22 Z" fill="none" stroke="#0E0F0C" stroke-width="1.5"></path>
+  <text x="60" y="74" text-anchor="middle" font-family="&#39;Cormorant Garamond&#39;, Georgia, serif" font-size="56" font-weight="500" fill="#0E0F0C" letter-spacing="-2">VF</text>
+  <line x1="42" y1="86" x2="78" y2="86" stroke="#0E0F0C" stroke-width="1"></line>
+</svg>

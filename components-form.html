@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Form Inputs</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;padding:24px;background:var(--bone);font-family:var(--font-body);}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ink-60);}
+  input, select, textarea{font-family:var(--font-body);font-size:15px;padding:12px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);outline:none;border-radius:0;}
+  input:focus{border-color:var(--gold);}
+  .check{flex-direction:row;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);font-weight:500;}
+  .check input{width:18px;height:18px;border:1px solid var(--ink);background:transparent;}
+</style></head><body>
+<div class="grid">
+  <label>Nombre<input value="María González"></label>
+  <label>WhatsApp<input value="+52 55 1234 5678"></label>
+  <label style="grid-column:span 2">Producto de interés
+    <select>
+      <option>Seguro de Vida</option>
+      <option>Gastos Médicos Mayores</option>
+      <option>Plan Personal de Retiro</option>
+      <option>Inversión Patrimonial</option>
+      <option>Modalidad 40</option>
+      <option>Asesoría AFORE</option>
+      <option>No estoy segura, quiero asesoría</option>
+    </select>
+  </label>
+  <label class="check"><input type="checkbox" checked> Acepto recibir confirmación por WhatsApp</label>
+</div>
+</body></html>
